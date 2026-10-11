@@ -1,0 +1,10 @@
+| Design Objectives | Weights | robotic arm | xy gantry| cable driven | A DO4 |
+| --- | --- | --- | --- | --- | --- |
+| Safety | 8 | ++ | Datum | ++ | -- |
+| Ease of use | 9 | 0 | Datum | + | -- |
+| Portability | 5 | + | Datum | + | - |
+| Use of standard parts | 5 | 0 | Datum | 0 | + |
+| Cost | 9 | + | Datum | 0 | - |
+| Score(+) | | 31 | 0 | 25 | 5 |
+| Score (-) | | 0 | 0 | 0 | -48 |
+| Total | | 31 | 0 | 30 | -43 |
