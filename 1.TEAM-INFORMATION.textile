@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Information</title>
+
+    <style>
+        body {
+            background-color: #0d1117;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 25px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #58a6ff;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #161b22;
+            font-size: 15px;
+        }
+
+        th, td {
+            border: 1px solid #30363d;
+            padding: 16px 12px;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        th {
+            background-color: #21262d;
+            color: #58a6ff;
+            text-align: center;
+        }
+
+        tbody tr:hover {
+            background-color: #21262d;
+        }
+
+        td:first-child,
+        td:nth-child(4) {
+            text-align: center;
+        }
+
+        a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 12px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>TEAM INFORMATION</h1>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Sl. No.</th>
+                    <th>Name</th>
+                    <th>SRN No.</th>
+                    <th>Roll No.</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Sachin</td>
+                    <td>01FE26BEC008</td>
+                    <td>1504</td>
+                    <td><a href="mailto:01FE26BEC008@kletech.ac.in">01FE26BEC008@kletech.ac.in</a></td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Surabhi</td>
+                    <td>01FE26BEC010</td>
+                    <td>1506</td>
+                    <td><a href="mailto:01FE26BEC010@kletech.ac.in">01FE26BEC010@kletech.ac.in</a></td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Saanvi Kerur</td>
+                    <td>01FE26BEC516</td>
+                    <td>1545</td>
+                    <td><a href="mailto:01FE26BEC516@kletech.ac.in">01FE26BEC516@kletech.ac.in</a></td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Shubham</td>
+                    <td>01FE26BEC003</td>
+                    <td>1558</td>
+                    <td><a href="mailto:01FE26BEC003@kletech.ac.in">01FE26BEC003@kletech.ac.in</a></td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Sanjeet</td>
+                    <td>01FE26BEC065</td>
+                    <td>1564</td>
+                    <td><a href="mailto:01FE26BEC065@kletech.ac.in">01FE26BEC065@kletech.ac.in</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
